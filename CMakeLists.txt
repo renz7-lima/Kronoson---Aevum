@@ -31,7 +31,8 @@ juce_add_plugin(Aevum
 
 target_sources(Aevum PRIVATE
     Source/PluginProcessor.cpp
-    Source/PluginEditor.cpp)
+    Source/PluginEditor.cpp
+    Source/Parameters.cpp)
 
 target_compile_definitions(Aevum PUBLIC
     JUCE_WEB_BROWSER=0
